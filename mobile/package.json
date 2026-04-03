@@ -1,0 +1,37 @@
+{
+  "name": "yiyu-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "55.0.10-canary-20260328-bdc6273",
+    "expo-asset": "55.0.11-canary-20260328-bdc6273",
+    "expo-audio": "55.0.10-canary-20260328-bdc6273",
+    "expo-blur": "55.0.11-canary-20260328-bdc6273",
+    "expo-constants": "55.0.10-canary-20260328-bdc6273",
+    "expo-file-system": "^55.0.13-canary-20260328-bdc6273",
+    "expo-haptics": "55.0.10-canary-20260328-bdc6273",
+    "expo-linking": "55.0.10-canary-20260328-bdc6273",
+    "expo-router": "55.0.9-canary-20260328-bdc6273",
+    "expo-secure-store": "55.0.10-canary-20260328-bdc6273",
+    "expo-speech-recognition": "^3.1.2",
+    "expo-status-bar": "55.0.5-canary-20260328-bdc6273",
+    "lucide-react-native": "1.7.0",
+    "react": "19.2.0",
+    "react-native": "0.83.4",
+    "react-native-safe-area-context": "5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "typescript": "5.9.3"
+  }
+}
